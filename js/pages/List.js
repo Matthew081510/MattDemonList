@@ -43,7 +43,7 @@ export default {
                     <iframe class="video" id="videoframe" :src="video" frameborder="0"></iframe>
                     <ul class="stats">
                         <li>
-                            <div class="type-title-sm">Attempts</div>
+                            <div class="type-title-sm">Attempts / Time</div>
                             <p>{{ level.percentToQualify }}</p>
                         </li>
                         <li>
