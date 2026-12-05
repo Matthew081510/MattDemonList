@@ -79,7 +79,7 @@ export default {
                         </ol>
                     </template>
                     <p>
-                        This i just a demon list of levels I have beaten ordered by my opinion :D
+                        This i just a platformer demon list of levels I have beaten ordered by my opinion (Attempts and Time are from when I first beat it) :D
                     </p>
                 </div>
             </div>
